@@ -534,7 +534,7 @@ function mergeMoves(moves) {
 //   P2B_FALLBACK    nodes for one bounded phase-2 call when minimal caps out
 //   PD_*            depth-13 pass, capped per cube and across the whole set
 // ---------------------------------------------------------------------------
-const PER_CUBE_NODES = 90000000;
+const PER_CUBE_NODES = 40000000;
 const P2A_CALL = 2000000;
 const P2B_CALL = 5000000;
 const P2B_FALLBACK = 300000;

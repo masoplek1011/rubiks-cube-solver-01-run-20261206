@@ -536,13 +536,13 @@ function mergeMoves(moves) {
 // ---------------------------------------------------------------------------
 const PER_CUBE_NODES = 40000000;
 const P2A_CALL = 2000000;
-const P2B_CALL = 5000000;
+const P2B_CALL = 3000000;
 const P2B_FALLBACK = 300000;
-const POLISH_CALL = 1000000;
-const P2A_ENDPOINTS = 8;
+const POLISH_CALL = 500000;
+const P2A_ENDPOINTS = 1;
 const PD_MIN_LEN = 20;
 const PD_CUBE_BUDGET = 20000000;
-const PD_GLOBAL_BUDGET = 150000000;
+const PD_GLOBAL_BUDGET = 100000000;
 let pdUsed = 0;
 
 // Solve phase 2 minimally for one phase-1 endpoint, within a per-call

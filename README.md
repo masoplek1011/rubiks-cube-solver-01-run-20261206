@@ -32,9 +32,9 @@ deepening (IDA*) search:
   endpoints. A depth-13 phase-1 pass runs for cubes still above 20 moves.
   Adjacent turns of the same face are merged at the phase junction.
 - The search is bounded by a fixed **node count**, never by wall time, so two
-  runs produce byte-identical output. On the practice set it averages about
-  20 moves per cube in roughly 20 seconds for all ten cubes, well inside
-  the 60-second limit.
+  runs produce byte-identical output. On the practice set it averages 19.7
+  moves per cube (score 672,250/1,000,000) in roughly 28 seconds for all ten
+  cubes, well inside the 60-second limit.
 
 ## Run it locally
 
